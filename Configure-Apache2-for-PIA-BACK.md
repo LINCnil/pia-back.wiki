@@ -1,0 +1,30 @@
+Find the path to ruby with `which ruby`
+
+Change _YOUR_DOMAIN_NAME_, _YOUR_EMAIL_SUPPORT_ and _PATH_TO_RUBY_
+
+```
+<VirtualHost *:80>
+        ServerName _YOUR_DOMAIN_NAME_
+
+        ServerAdmin _YOUR_EMAIL_SUPPORT_
+        DocumentRoot /var/www/pia-back/public
+        PassengerRuby _PATH_TO_RUBY_
+        ErrorLog ${APACHE_LOG_DIR}/error_pia_back.log
+        CustomLog ${APACHE_LOG_DIR}/access_pia_back.log combined
+
+        <Directory /var/www/pia-back/public>
+            # This relaxes Apache security settings.
+            AllowOverride all
+            # MultiViews must be turned off.
+            Options -MultiViews
+            Order allow,deny
+            Allow from all
+            # Require all granted
+            Options Indexes ExecCGI FollowSymLinks
+        </Directory>
+</VirtualHost>
+```
+
+Enable this new site and reload Apache2:
+
+`sudo a2ensite pia-back && sudo systemctl reload apache2`
