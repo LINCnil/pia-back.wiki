@@ -3,11 +3,14 @@
 * [Install all dependencies](https://github.com/LINCnil/pia-back/wiki/Install-all-dependencies)
 * Install a web server (Choose between Apache2 or Nginx)
   * [Apache2](https://github.com/LINCnil/pia-back/wiki/Install-a-web-server-(Apache2))
-  * Nginx
+  * [Nginx](https://github.com/LINCnil/pia-back/wiki/Install-a-web-server-(Nginx))
 * Install the applications (PIA and/or PIA-BACK)
   * Install the Frontend (PIA)
-    * Install NVM
+    * [Install NVM](https://github.com/LINCnil/pia-back/wiki/Install-NVM)
+    * [Install the application PIA](https://github.com/LINCnil/pia-back/wiki/Install-the-application-PIA)
   * Install the Backend (PIA-BACK)
-    * Install ruby
-    * Install PostgreSQL
-* Enable SSL for HTTPS
+    * [Install ruby](https://github.com/LINCnil/pia-back/wiki/Install-ruby)
+    * [Install PostgreSQL](https://github.com/LINCnil/pia-back/wiki/Install-PostgreSQL)
+    * [Install PhusionPassenger](https://github.com/LINCnil/pia-back/wiki/Install-PhusionPassenger)
+    * [Install the application PIA-BACK](https://github.com/LINCnil/pia-back/wiki/Install-the-application-PIA-BACK)
+* [Enable SSL for HTTPS]()
