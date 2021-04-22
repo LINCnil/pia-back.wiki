@@ -15,6 +15,6 @@
     * [Install PostgreSQL](https://github.com/LINCnil/pia-back/wiki/Install-PostgreSQL)
     * [Install PhusionPassenger](https://github.com/LINCnil/pia-back/wiki/Install-PhusionPassenger)
     * [Install the application PIA-BACK](https://github.com/LINCnil/pia-back/wiki/Install-the-application-PIA-BACK)
-      * [Configure Apache2]()
-      * [Configure Nginx]()
+      * [Configure Apache2](https://github.com/LINCnil/pia-back/wiki/Configure-Apache2-for-PIA-BACK)
+      * [Configure Nginx](https://github.com/LINCnil/pia-back/wiki/Configure-Nginx-for-PIA-BACK)
 * [Enable SSL for HTTPS](https://github.com/LINCnil/pia-back/wiki/Enable-SSL-for-HTTPS)
