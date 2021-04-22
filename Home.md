@@ -1,7 +1,7 @@
 # You can use this wiki to install the Frontend and Backend on an Ubuntu 20.04 server.
 
-* Install all dependencies
-* Install a web server (Choose between Apache2 or Nginx)
+* [Install all dependencies](https://github.com/LINCnil/pia-back/wiki/Install-all-dependencies)
+* [Install a web server](https://github.com/LINCnil/pia-back/wiki/Install-a-web-server) (Choose between Apache2 or Nginx)
   * Apache2
   * Nginx
 * Install the applications (PIA and/or PIA-BACK)
