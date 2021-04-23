@@ -1,6 +1,8 @@
 # Clone the PIA-BACK repository and install the necessary gems
 
-`cd ~/ && git clone https://github.com/LINCnil/pia-back.git && sudo mkdir /var/www && sudo mv ~/pia-back /var/www && cd /var/www/pia-back` to clone the repository and cd into its folder.
+To clone the repository and `cd` into its folder, type:
+
+`cd ~/ && git clone https://github.com/LINCnil/pia-back.git && sudo mkdir /var/www && sudo mv ~/pia-back /var/www && cd /var/www/pia-back` 
 
 Overwrite the local ruby version: `rbenv local 2.7.3`
 
@@ -19,13 +21,11 @@ echo RAILS_ENV=production >> .env
 echo SECRET_KEY_BASE=$(bundle exec rake secret) >> .env
 ```
 
+Create an environment configuration file for production mode: `nano config/secrets.yml`
 
-Create an environment configuration file for production mode
-```
-nano config/secrets.yml
-```
 
-and paste:
+Paste into this file:
+
 ```
 production:
   secret_key_base: <%= ENV["SECRET_KEY_BASE"] %>
