@@ -1,5 +1,9 @@
 Find the path to ruby with `which ruby`
 
+Create a new VirtualHost:
+
+`sudo nano /etc/apache2/sites-available/pia-back.conf`
+
 Change _YOUR_DOMAIN_NAME_, _YOUR_EMAIL_SUPPORT_ and _PATH_TO_RUBY_
 
 ```
