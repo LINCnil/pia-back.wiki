@@ -1,18 +1,14 @@
 # Clone project and install dependencies
 
-First, clone the pia project from LINCnil repository
-```
-https://github.com/LINCnil/pia.git
-```
+First, clone the PIA project from the LINCnil repository:
 
-move back and change rights
-```sudo chown -R $USER ./pia```
+`
+cd ~/ && git clone https://github.com/LINCnil/pia.git
+`
 
-Would you like to checkout on the latest tag you could do ?
-```
-latesttag=$(git describe --tags)
-echo checking out ${latesttag}
-git checkout ${latesttag}
-```
+Move the folder inside /var/www
 
-Next, go to pia folder and type ```npm install``` to download dependencies. Build a production version ```npm run build --prod```, this command creates a **dist/pia** directory. 
+`sudo mv pia /var/www`
+
+Next, go inside the folder and type `yarn install` to download dependencies.
+Build a production version `yarn prod`, this command creates a **dist/pia** directory. 
