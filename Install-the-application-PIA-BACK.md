@@ -31,6 +31,17 @@ production:
   secret_key_base: <%= ENV["SECRET_KEY_BASE"] %>
 ```
 
+### Configuring the database engine
+
+Make a working copy of application and database config yaml files and update this file with your postgres configuration
+```
+cd /var/www/pia-back
+cp config/database.example.yml config/database.yml
+```
+
+Open the file `nano pia-back/config/database.yml` and add 'pia' as username and its password in the 'production' section at the bottom 
+
+
 ### Run the migrations to create the tables of the database
 
 ```
