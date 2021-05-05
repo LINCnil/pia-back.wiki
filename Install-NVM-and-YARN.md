@@ -3,7 +3,8 @@
 This part is based on the [nvm documentation]
 (https://github.com/nvm-sh/nvm)
 
-Use the sh script for easy install
+Use the sh script for easy install:
+
 `
 curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.38.0/install.sh | bash
 `
