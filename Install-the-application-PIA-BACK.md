@@ -1,10 +1,12 @@
 # Clone the PIA-BACK repository and install the necessary gems
 
-To clone the repository and `cd` into its folder, type:
+Clone the repository and `cd` into its folder:
 
-`cd ~/ && git clone https://github.com/LINCnil/pia-back.git && sudo mkdir /var/www && sudo mv ~/pia-back /var/www && cd /var/www/pia-back` 
+```
+cd ~/ && git clone https://github.com/LINCnil/pia-back.git && sudo mkdir /var/www && sudo mv ~/pia-back /var/www && cd /var/www/pia-back
+```
 
-Overwrite the local ruby version: `rbenv local 2.7.3`
+If needed you can overwrite thee ruby veresion with: `rbenv local x.y.z`
 
 Launch bundler to install all dependencies: `bundle install`
 
