@@ -4,11 +4,15 @@ This part is based on the [nvm documentation]
 (https://github.com/nvm-sh/nvm)
 
 Use the sh script for easy install
-```
+`
 curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.38.0/install.sh | bash
-```
+`
 
-Install node 12 version using nvm manager
-```
+Install node version 12 using NVM manager
+`
 nvm install 12
-```
+`
+
+Install YARN:
+
+`npm install -g yarn`
