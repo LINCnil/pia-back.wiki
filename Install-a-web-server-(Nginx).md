@@ -1,5 +1,7 @@
-# Install Nginx on the server
+# Install: Nginx server
 
-```
-sudo apt install nginx
-```
+`sudo apt-get -y install nginx`
+
+then the following cryptographic software:
+`sudo apt-get -y install dirmngr gnupg` 
+
