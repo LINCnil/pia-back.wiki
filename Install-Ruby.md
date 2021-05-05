@@ -17,7 +17,7 @@ Add ~/.rbenv/bin to your $PATH for access to the rbenv command-line utility:
 
 Then setup rbenv in your shell with `~/.rbenv/bin/rbenv init`, or just type `echo 'eval "$(rbenv init -)"' >> ~/.bashrc`,
 
-Then restart your shell.
+Then restart your shell: `source ~/.bashrc`
 
 Once rbenv is installed, it needs the ruby-build plugin to be able to install versions of Ruby.
 
