@@ -46,6 +46,6 @@ Open the file `nano config/database.yml` and add 'pia' as username and its passw
 ### Run the migrations to create the tables of the database
 
 ```
-bin/rails db:create
-bin/rails db:migrate
+RAILS_ENV=production bin/rails db:create
+RAILS_ENV=production bin/rails db:migrate
 ```
