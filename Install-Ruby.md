@@ -1,5 +1,3 @@
-# Install Ruby
-
 ## System install
 The quick way is to make a system install without version management.
 
