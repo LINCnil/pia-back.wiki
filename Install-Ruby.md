@@ -13,9 +13,9 @@ Start by cloning the following repository:
 
 Add ~/.rbenv/bin to your $PATH for access to the rbenv command-line utility:
 
-`echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.bash_profile`
+`echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.bashrc`
 
-Then setup rbenv in your shell with `~/.rbenv/bin/rbenv init`, or just type `echo 'eval "$(rbenv init -)"' >> ~/.bash_profile`,
+Then setup rbenv in your shell with `~/.rbenv/bin/rbenv init`, or just type `echo 'eval "$(rbenv init -)"' >> ~/.bashrc`,
 
 Then restart your shell.
 
