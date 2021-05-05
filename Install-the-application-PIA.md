@@ -10,7 +10,7 @@ Move the folder inside /var/www
 
 `sudo mv pia /var/www`
 
-Next, go inside the folder and type `yarn install` to download dependencies.
+Next, go inside the folder `cd /var/www/pia` and type `yarn install` to download dependencies.
 
 Then, build a production version with:
 
