@@ -27,10 +27,10 @@ then `git clone https://github.com/rbenv/ruby-build.git "$(rbenv root)"/plugins/
 
 You should at this point be able to run the command `rbenv install -l`, which gives a list of versions to choose from.
 
-We recommend installing 2.7.3 or higher with the command `rbenv install 2.7.3`
+We recommend installing 2.6.7 or higher with the command `rbenv install 2.6.7`
 
-After the compilation, you must set the ruby version as global: `rbenv global 2.7.3`
+After the compilation, you must set the ruby version as global: `rbenv global 2.6.7`
 
 ## Checking your Ruby version
 
-Type `ruby --version` to show the current version. It should display 2.7.3.
+Type `ruby --version` to show the current version.
