@@ -12,4 +12,6 @@ Move the folder inside /var/www
 
 Next, go inside the folder and type `yarn install` to download dependencies.
 
-Then, build a production version with `yarn prod`, this command creates a **dist/pia** directory. 
+Then, build a production version with:
+
+`cp src/environments/environment.prod.ts.example src/environments/environment.prod.ts && yarn prod`, this command will create a **dist/pia** directory. 
