@@ -1,6 +1,5 @@
 # Install Ruby
 
-_You can do this either way according to your needs_
 #### 1. __*system install*__
 The quick way is to make a system install without version management.
 
