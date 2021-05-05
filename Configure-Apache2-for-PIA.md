@@ -1,6 +1,6 @@
 Create a new VirtualHost:
 
-`sudo nano server /etc/apache2/sites-available/pia.conf`
+`sudo nano /etc/apache2/sites-available/pia.conf`
 
 And paste:
 
