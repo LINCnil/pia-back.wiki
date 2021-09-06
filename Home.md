@@ -4,7 +4,7 @@
 * Installer un serveur web (choisir entre Apache2 et Nginx)
   * [Apache2](https://github.com/LINCnil/pia-back/wiki/Installer-un-serveur-web-(Apache2))
   * [Nginx](https://github.com/LINCnil/pia-back/wiki/Installer-un-serveur-web-(Nginx))
-* Installer les applications(PIA et/ou PIA-BACK)
+* Installer les applications (PIA et/ou PIA-BACK)
   * Installer le Front Office (PIA)
     * [Installer NVM et YARN](https://github.com/LINCnil/pia-back/wiki/Installation-de-NVM-et-de-YARN)
     * [Installer l'application PIA](https://github.com/LINCnil/pia-back/wiki/Installer-l'application-PIA)
