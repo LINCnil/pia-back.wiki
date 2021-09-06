@@ -6,7 +6,7 @@ Clone the repository and `cd` into its folder:
 cd ~/ && git clone https://github.com/LINCnil/pia-back.git && sudo mv ~/pia-back /var/www && cd /var/www/pia-back
 ```
 
-If needed you can overwrite thee ruby veresion with: `rbenv local x.y.z`
+If needed you can overwrite the ruby version with: `rbenv local x.y.z`
 
 Launch bundler to install all dependencies: `gem install bundler && bundle install`
 
