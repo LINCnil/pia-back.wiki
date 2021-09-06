@@ -6,9 +6,9 @@ Et y copier dedans :
 
 ```
 <VirtualHost *:80>
-        ServerName _LE_NOM_DE_VOTRE_DOMAINE_
+        ServerName _YOUR_DOMAIN_NAME_
 
-        ServerAdmin _VOTRE_EMAIL_DE_SUPPORT_
+        ServerAdmin _YOUR_EMAIL_SUPPORT_
         DocumentRoot /var/www/pia/dist/pia
         ErrorLog ${APACHE_LOG_DIR}/error_pia.log
         CustomLog ${APACHE_LOG_DIR}/access_pia.log combined
