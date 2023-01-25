@@ -14,4 +14,4 @@ Ensuite, aller dans le dossier `cd /var/www/pia` et saisir `yarn install` pour t
 
 Puis construire la version de production avec :
 
-`cp src/environments/environment.prod.ts.example src/environments/environment.prod.ts && yarn prod`, cette commande créera un dossier **dist/pia**. 
+`yarn prod`, cette commande créera un dossier **dist/pia**. 
