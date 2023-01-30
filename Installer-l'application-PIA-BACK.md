@@ -7,7 +7,7 @@ cd ~/ && git clone https://github.com/LINCnil/pia-back.git && sudo mv ~/pia-back
 ```
 Si nécessaire, vous pouvez écraser la version Ruby avec : `rbenv local x.y.z`
 
-Lancer le bundler pour installer toutes les dépendances : `gem install bundler && bundle install`
+Lancer bundler pour installer toutes les dépendances : `bundle install`
 
 ### Configurer SECRET_KEY_BASE et RAILS_ENV pour la production :
 
