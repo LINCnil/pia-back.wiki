@@ -5,7 +5,7 @@ Cette section est basé sur la [documentation Nvm](https://github.com/nvm-sh/nvm
 Utiliser le script sh pour une installation simple :
 
 `
-curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.1/install.sh | bash
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.3/install.sh | bash
 `
 
 Installer la version de node 14 en utilisant le manager Nvm
