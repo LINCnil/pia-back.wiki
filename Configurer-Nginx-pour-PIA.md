@@ -31,4 +31,6 @@ sudo ln -s /etc/nginx/sites-available/pia /etc/nginx/sites-enabled/pia
 
 Relancer Nginx:
 
-`sudo systemctl reload nginx`
+```
+sudo systemctl reload nginx
+```
