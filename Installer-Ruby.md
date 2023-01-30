@@ -6,10 +6,6 @@ Cela peut-être effectué avec la commande suivante : `sudo apt-get install ruby
 
 Ensuite, se référer à la section "Vérifier votre version de Ruby" de ce chapitre. 
 
-## Ou avec Snap (solution recommandée)
-
-`sudo snap install ruby --channel=3.1/stable --classic`
-
 ## Ou avec un gestionnaire de version
 Si vous avez besoin d'un gestionnaire de version, voici un guide rapide pour installer rbenv (voir : https://github.com/rbenv/rbenv). 
 Commencer par cloner le répertoire suivant :
