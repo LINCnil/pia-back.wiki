@@ -8,7 +8,7 @@ Puis saisir dedans :
 
 ```
 server {
-        root /var/www/pia/dist/pia;
+        root /var/www/pia/dist/pia-angular;
 
         # Add index.php to the list if you are using PHP
         index index.html index.htm index.nginx-debian.html;
