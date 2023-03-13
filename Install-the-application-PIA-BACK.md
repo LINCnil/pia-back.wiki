@@ -12,12 +12,6 @@ Launch bundler to install all dependencies: `bundle install`
 
 ### Configure SECRET_KEY_BASE and RAILS_ENV production:
 
-Edit the file `nano Gemfile` and change the line `gem 'dotenv-rails', groups: [:development, :test]` to `gem 'dotenv-rails'`
-
-Run `bundle install`
-
-Then:
-
 ```
 echo RAILS_ENV=production >> .env
 echo SECRET_KEY_BASE=$(bundle exec rake secret) >> .env
