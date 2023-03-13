@@ -17,6 +17,7 @@ echo SECRET_KEY_BASE=$(bundle exec rake secret) >> .env
 ```
 
 Créer un fichier de configuration d'environnement pour le mode production : `nano config/secrets.yml`
+
 Coller dans ce fichier les lignes suivantes :
 
 ```
