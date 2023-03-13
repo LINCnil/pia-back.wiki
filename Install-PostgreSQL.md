@@ -14,5 +14,7 @@ Connect and change the pia password:
 
 ```
 sudo -u postgres psql
+```
+```
 \password pia
 ```
