@@ -1,4 +1,4 @@
-# (FRANÇAIS) Installation du Front Office et du Back Office de PIA avec Ubuntu serveur 20.04
+# [FRANÇAIS] Installation du Front Office et du Back Office de PIA avec Ubuntu serveur 20.04
 
 * [Installer toutes les dépendances](https://github.com/LINCnil/pia-back/wiki/Installer-toutes-les-d%C3%A9pendances)
 * Installer un serveur web (choisir entre Apache2 et Nginx)
@@ -19,7 +19,7 @@
       * [Configurer Nginx](https://github.com/LINCnil/pia-back/wiki/Configurer-Nginx-pour-PIA-BACK)
 * [Activer SSL pour HTTPS](https://github.com/LINCnil/pia-back/wiki/Activer-SSL-pour-HTTPS)
 
-# (ENGLISH) Installing PIA's Frontend and Backend on an Ubuntu 20.04 server
+# [ENGLISH] Installing PIA's Frontend and Backend on an Ubuntu 20.04 server
 
 * [Install all dependencies](https://github.com/LINCnil/pia-back/wiki/Install-all-dependencies)
 * Install a web server (Choose between Apache2 or Nginx)
