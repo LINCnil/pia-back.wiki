@@ -1,6 +1,9 @@
 # Install postgresql
 
-`sudo apt-get -y install postgresql postgresql-contrib` to install
+Type:
+```
+sudo apt-get -y install postgresql postgresql-contrib
+```
 
 Create a new user:
 ```
