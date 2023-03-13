@@ -8,7 +8,7 @@ cd ~/ && git clone https://github.com/LINCnil/pia-back.git && sudo mv ~/pia-back
 
 If needed you can overwrite the ruby version with: `rbenv local x.y.z`
 
-Launch bundler to install all dependencies: `gem install bundler && bundle install`
+Launch bundler to install all dependencies: `bundle install`
 
 ### Configure SECRET_KEY_BASE and RAILS_ENV production:
 
