@@ -1,6 +1,6 @@
 # Installer node avec le manager Nvm :
 
-Cette section est basé sur la [documentation Nvm](https://github.com/nvm-sh/nvm)
+Cette section est basée sur la [documentation Nvm](https://github.com/nvm-sh/nvm)
 
 Utiliser le script sh pour une installation simple :
 
