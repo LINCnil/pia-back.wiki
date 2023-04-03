@@ -27,3 +27,5 @@ Autoriser et activer ce nouveau site :
 sudo ln -s /etc/nginx/sites-available/pia-back /etc/nginx/sites-enabled/pia-back
 sudo systemctl reload nginx
 ```
+
+Si vous effectuez des modifications sur pia-back, veuillez relancer l'application en suivant la documentation de Passenger https://www.phusionpassenger.com/library/admin/apache/restart_app.html
