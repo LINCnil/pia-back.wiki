@@ -32,3 +32,5 @@ Changer _YOUR_DOMAIN_NAME_, _YOUR_EMAIL_SUPPORT_ et _PATH_TO_RUBY_
 Autoriser et activer ce nouveau site, puis recharger Apache2 :
 
 `sudo a2ensite pia-back && sudo systemctl reload apache2`
+
+Si vous effectuez des modifications sur pia-back, veuillez relancer l'application en suivant la documentation de Passenger https://www.phusionpassenger.com/library/admin/apache/restart_app.html
