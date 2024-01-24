@@ -18,3 +18,7 @@ sudo -u postgres psql
 ```
 \password pia
 ```
+
+Additional documentation:
+- Basic installation on Debian: [wiki.debian.org/PostgreSql](https://wiki.debian.org/PostgreSql)
+- For Ubuntu, you can use: [help.ubuntu.com/community/PostgreSQL](https://help.ubuntu.com/community/PostgreSQL)
