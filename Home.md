@@ -13,7 +13,7 @@
   * [Install Ruby](https://github.com/LINCnil/pia-back/wiki/Install-ruby)
   * [Install PostgreSQL](https://github.com/LINCnil/pia-back/wiki/Install-PostgreSQL)
   * [Install PhusionPassenger](https://github.com/LINCnil/pia-back/wiki/Install-PhusionPassenger)
-  * [Install the `pia-back` application](https://github.com/LINCnil/pia-back/wiki/Install-the-application-PIA-BACK)
+  * [Install the `pia-back` application](https://github.com/LINCnil/pia-back/wiki/Install-the-pia-back-application)
     * [Configure Apache2](https://github.com/LINCnil/pia-back/wiki/Configure-Apache2-for-PIA-BACK)
     * [Configure Nginx](https://github.com/LINCnil/pia-back/wiki/Configure-Nginx-for-PIA-BACK)
 * [Enable SSL for HTTPS](https://github.com/LINCnil/pia-back/wiki/Enable-SSL-for-HTTPS)
