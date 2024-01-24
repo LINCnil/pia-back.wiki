@@ -102,7 +102,9 @@ Supported locales: bg, cs, da, de, el, en, es, et, fi, fr, hr, hu, it, lt, lv, n
 # [OPTIONAL] Enable the authentication mode
 
 Set `ENABLE_AUTHENTICATION=true` inside your `.env` file.
-
+This will enable the authentication block on the `pia` Frontend homepage:
+![image](https://github.com/LINCnil/pia-back/assets/24872475/8983f01e-008e-4777-b084-4b3ff64fca06)
+ 
 ## Create the first admin account
 
 Enter the rails console with `bin/rails c`
