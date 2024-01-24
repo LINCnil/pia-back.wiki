@@ -8,6 +8,9 @@
 * [Create the database then the tables by running the migrations](https://github.com/LINCnil/pia-back/wiki/Install-the-application-PIA-BACK#create-the-database-then-the-tables-by-running-the-migrations)
 * [Configure the application and generate your CLIENT ID and CLIENT SECRET](https://github.com/LINCnil/pia-back/wiki/Install-the-application-PIA-BACK#configure-the-application-and-generate-your-client-id-and-client-secret)
 
+* [SMTP configuration](https://github.com/LINCnil/pia-back/wiki/Install-the-application-PIA-BACK#smtp-configuration)
+* [Configure the default locale for the authentication emails](https://github.com/LINCnil/pia-back/wiki/Install-the-application-PIA-BACK#configure-the-default-locale-for-the-authentication-emails)
+
 # Clone the `pia-back` repository and go in it
 
 Clone the repository and `cd` into its folder:
