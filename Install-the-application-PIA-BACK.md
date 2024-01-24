@@ -3,8 +3,12 @@
 * [Clone the `pia-back` repository](https://github.com/LINCnil/pia-back/wiki/Install-the-application-PIA-BACK#clone-the-pia-back-repository)
 * [Create and fill the database.yml file](https://github.com/LINCnil/pia-back/wiki/Install-the-application-PIA-BACK#create-and-fill-the-databaseyml-file)
 * [Install all dependencies](https://github.com/LINCnil/pia-back/wiki/Install-the-application-PIA-BACK#install-all-dependencies)
-* [Configure SECRET_KEY_BASE and RAILS_ENV production](https://github.com/LINCnil/pia-back/wiki/Install-the-application-PIA-BACK#configure-secret_key_base-and-rails_env-production)
+* [Generate and fill the secret_key_base in your application credentials](https://github.com/LINCnil/pia-back/wiki/Install-the-application-PIA-BACK#generate-and-fill-the-secret_key_base-in-your-application-credentials)
+* [Get a copy of the .env example file and fill it with the adequate information](https://github.com/LINCnil/pia-back/wiki/Install-the-application-PIA-BACK#get-a-copy-of-the-env-example-file-and-fill-it-with-the-adequate-information)
+
+* Create the database
 * [Run the migrations to create the tables of the database](https://github.com/LINCnil/pia-back/wiki/Install-the-application-PIA-BACK#run-the-migrations-to-create-the-tables-of-the-database)
+
 * [Configure the application and generate your CLIENT ID and CLIENT SECRET](https://github.com/LINCnil/pia-back/wiki/Install-the-application-PIA-BACK#configure-the-application-and-generate-your-client-id-and-client-secret)
 
 # Clone the `pia-back` repository and go in it
