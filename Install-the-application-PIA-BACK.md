@@ -51,11 +51,9 @@ Generate the `DEVISE_SECRET_KEY` with `bin/rake secret` and paste the secret key
 
 Generate the `DEVISE_PEPPER` with `bin/rake secret` and paste the secret key in the file.
 
-# Create the database
+# Create the database then the tables by running the migrations
 
 `RAILS_ENV=production bin/rails db:create`
-
-# Create the database tables by running the migrations
 
 `RAILS_ENV=production bin/rails db:migrate`
 
