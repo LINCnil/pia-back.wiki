@@ -143,3 +143,7 @@ set `DEVISE_LDAP_LOGGER_ADMIN_BIND=true` inside your `.env` file and set up LDAP
 ldap_admin_user: [Fill it with the LDAP admin user]
 ldap_admin_user_password: [Fill it with admin user password]
 ```
+
+## [OPTIONAL] Single Sign-On (SSO)
+
+Feature and documentation to come.
