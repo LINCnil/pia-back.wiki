@@ -43,3 +43,19 @@ production:
 RAILS_ENV=production bin/rails db:create
 RAILS_ENV=production bin/rails db:migrate
 ```
+
+### Configure the application and generate your CLIENT ID and CLIENT SECRET
+
+Set `ENABLE_AUTHENTICATION=true` inside your `.env` file
+
+Enter the rails console with `bin/rails c`
+
+Launch the command `Doorkeeper::Application.create(name: "PIA", redirect_uri: "urn:ietf:wg:oauth:2.0:oob", scopes: ["read", "write"])`
+
+Find your Client ID and Client SECRET by using `Doorkeeper::Application.select(:uid, :secret).last.uid` and `Doorkeeper::Application.select(:uid, :secret).last.secret`
+
+See:
+
+![image](https://github.com/LINCnil/pia-back/assets/24872475/b82f817d-6faa-4e9a-b5bb-df056049abc5)
+
+You will need the CLIENT ID and the CLIENT SECRET data to enable the authentication mode in your PIA Frontend application, in the "Settings" page.
