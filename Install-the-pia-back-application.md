@@ -1,17 +1,17 @@
 # Summary
 
-* [Clone the `pia-back` repository and go in it](https://github.com/LINCnil/pia-back/wiki/Install-the-application-PIA-BACK#clone-the-pia-back-repository-and-go-in-it)
-* [Create and fill the database.yml file](https://github.com/LINCnil/pia-back/wiki/Install-the-application-PIA-BACK#create-and-fill-the-databaseyml-file)
-* [Install all dependencies](https://github.com/LINCnil/pia-back/wiki/Install-the-application-PIA-BACK#install-all-dependencies)
-* [Generate and fill the secret_key_base in your application credentials](https://github.com/LINCnil/pia-back/wiki/Install-the-application-PIA-BACK#generate-and-fill-the-secret_key_base-in-your-application-credentials)
-* [Get a copy of the .env example file and fill it with the adequate information](https://github.com/LINCnil/pia-back/wiki/Install-the-application-PIA-BACK#get-a-copy-of-the-env-example-file-and-fill-it-with-the-adequate-information)
-* [Create the database then the tables by running the migrations](https://github.com/LINCnil/pia-back/wiki/Install-the-application-PIA-BACK#create-the-database-then-the-tables-by-running-the-migrations)
-* [Configure the application and generate your CLIENT ID and CLIENT SECRET](https://github.com/LINCnil/pia-back/wiki/Install-the-application-PIA-BACK#configure-the-application-and-generate-your-client-id-and-client-secret)
-* [SMTP configuration](https://github.com/LINCnil/pia-back/wiki/Install-the-application-PIA-BACK#smtp-configuration)
-* [Configure the default locale for the authentication emails](https://github.com/LINCnil/pia-back/wiki/Install-the-application-PIA-BACK#configure-the-default-locale-for-the-authentication-emails)
-* [[OPTIONAL] Enable the authentication mode](https://github.com/LINCnil/pia-back/wiki/Install-the-application-PIA-BACK#optional-enable-the-authentication-mode)
-  * [Create the first admin account](https://github.com/LINCnil/pia-back/wiki/Install-the-application-PIA-BACK#create-the-first-admin-account)
-  * [[OPTIONAL] Enable LDAP mode](https://github.com/LINCnil/pia-back/wiki/Install-the-application-PIA-BACK#optional-enable-ldap-mode)
+* [Clone the `pia-back` repository and go in it](https://github.com/LINCnil/pia-back/wiki/Install-the-pia-back-application#clone-the-pia-back-repository-and-go-in-it)
+* [Create and fill the database.yml file](https://github.com/LINCnil/pia-back/wiki/Install-the-pia-back-application#create-and-fill-the-databaseyml-file)
+* [Install all dependencies](https://github.com/LINCnil/pia-back/wiki/Install-the-pia-back-application#install-all-dependencies)
+* [Generate and fill the secret_key_base in your application credentials](https://github.com/LINCnil/pia-back/wiki/Install-the-pia-back-application#generate-and-fill-the-secret_key_base-in-your-application-credentials)
+* [Get a copy of the .env example file and fill it with the adequate information](https://github.com/LINCnil/pia-back/wiki/Install-the-pia-back-application#get-a-copy-of-the-env-example-file-and-fill-it-with-the-adequate-information)
+* [Create the database then the tables by running the migrations](https://github.com/LINCnil/pia-back/wiki/Install-the-pia-back-application#create-the-database-then-the-tables-by-running-the-migrations)
+* [Configure the application and generate your CLIENT ID and CLIENT SECRET](https://github.com/LINCnil/pia-back/wiki/Install-the-pia-back-application#configure-the-application-and-generate-your-client-id-and-client-secret)
+* [SMTP configuration](https://github.com/LINCnil/pia-back/wiki/Install-the-pia-back-application#smtp-configuration)
+* [Configure the default locale for the authentication emails](https://github.com/LINCnil/pia-back/wiki/Install-the-pia-back-application#configure-the-default-locale-for-the-authentication-emails)
+* [[OPTIONAL] Enable the authentication mode](https://github.com/LINCnil/pia-back/wiki/Install-the-pia-back-application#optional-enable-the-authentication-mode)
+  * [Create the first admin account](https://github.com/LINCnil/pia-back/wiki/Install-the-pia-back-application#create-the-first-admin-account)
+  * [[OPTIONAL] Enable LDAP mode](https://github.com/LINCnil/pia-back/wiki/Install-the-pia-back-application#optional-enable-ldap-mode)
 
 # Clone the `pia-back` repository and go in it
 
