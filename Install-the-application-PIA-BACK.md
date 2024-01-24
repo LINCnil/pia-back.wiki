@@ -69,3 +69,29 @@ See:
 ![image](https://github.com/LINCnil/pia-back/assets/24872475/b82f817d-6faa-4e9a-b5bb-df056049abc5)
 
 You will need the CLIENT ID and the CLIENT SECRET data to enable the authentication mode in your PIA Frontend application, in the "Settings" page.
+
+# SMTP configuration
+Set up the SMTP credentials using `EDITOR='nano' rails credentials:edit`:
+
+```
+email_from: pia@xxxx.com
+smtp_address: xxxx
+smtp_port: xxxx
+smtp_domain: xxxx
+smtp_user_name: xxxx
+smtp_password: xxxx
+smtp_authentication: :cram_md5
+smtp_enable_starttls_auto: true
+```
+
+# Configure the default locale for the authentication emails
+
+The PIA tool can send different emails when the authentication module is enabled (new user, new evaluation ready, ...).
+
+The default locale for the content of the authentication emails is English (en).
+
+Define `DEFAULT_LOCALE="[locale key]"` inside your `.env` file to change the locale.
+
+For example, if you want to have French translations for the authenication emails, configure `DEFAULT_LOCALE="fr"` in your `.env` file.
+
+Supported locales: bg, cs, da, de, el, en, es, et, fi, fr, hr, hu, it, lt, lv, nl, no, pl, pt, ro, sl, sv.
