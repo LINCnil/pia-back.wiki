@@ -59,8 +59,6 @@ Generate the `DEVISE_PEPPER` with `bin/rake secret` and paste the secret key in 
 
 # Configure the application and generate your CLIENT ID and CLIENT SECRET
 
-Set `ENABLE_AUTHENTICATION=true` inside your `.env` file
-
 Enter the rails console with `bin/rails c`
 
 Launch the command `Doorkeeper::Application.create(name: "PIA", redirect_uri: "urn:ietf:wg:oauth:2.0:oob", scopes: ["read", "write"])`
@@ -98,3 +96,46 @@ Define `DEFAULT_LOCALE="[locale key]"` inside your `.env` file to change the loc
 For example, if you want to have French translations for the authenication emails, configure `DEFAULT_LOCALE="fr"` in your `.env` file.
 
 Supported locales: bg, cs, da, de, el, en, es, et, fi, fr, hr, hu, it, lt, lv, nl, no, pl, pt, ro, sl, sv.
+
+# [OPTIONAL] Enable the authentication mode
+
+Set `ENABLE_AUTHENTICATION=true` inside your `.env` file.
+
+## Create the first admin account
+
+Enter the rails console with `bin/rails c`
+
+Launch the command `User.create(email: 'YOUR_EMAIL', password: 'Azeazeaze123-', password_confirmation: 'Azeazeaze123-')` (your password should be at least 12 characters long, with numbers and special characters).
+
+Get your user, add him all roles and unlock him with the **unlock_access!** method:
+
+```
+    a = User.last
+    a.is_technical_admin = true
+    a.is_functional_admin = true
+    a.is_user = true
+    a.unlock_access!
+    a.save
+```
+
+## [OPTIONAL] Enable LDAP mode
+If you want to use the LDAP authentification mode, set `DEVISE_LDAP_LOGGER=true` inside your `.env` file.
+
+
+Set up the environment credentials variables using `EDITOR='nano' rails credentials:edit`:
+
+```
+ldap_host: [Fill it with the LDAP host]
+ldap_port: [Fill it with the LDAP port]
+ldap_attribute: [Fill it with the LDAP attribute]
+ldap_base: [Fill it with the LDAP base]
+ldap_ssl: [true or false]
+```
+
+If admin user binding is a necessity,
+set `DEVISE_LDAP_LOGGER_ADMIN_BIND=true` inside your `.env` file and set up LDAP admin user credentials:
+
+```
+ldap_admin_user: [Fill it with the LDAP admin user]
+ldap_admin_user_password: [Fill it with admin user password]
+```
