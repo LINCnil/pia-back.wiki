@@ -7,7 +7,7 @@
 * [Run the migrations to create the tables of the database](https://github.com/LINCnil/pia-back/wiki/Install-the-application-PIA-BACK#run-the-migrations-to-create-the-tables-of-the-database)
 * [Configure the application and generate your CLIENT ID and CLIENT SECRET](https://github.com/LINCnil/pia-back/wiki/Install-the-application-PIA-BACK#configure-the-application-and-generate-your-client-id-and-client-secret)
 
-# Clone the `pia-back` repository
+# Clone the `pia-back` repository and go in it
 
 Clone the repository and `cd` into its folder:
 
@@ -30,21 +30,22 @@ If needed you can overwrite the ruby version with: `rbenv local x.y.z`
 
 Launch bundler to install all dependencies: `bundle install`
 
-# Configure SECRET_KEY_BASE and RAILS_ENV production
+# Generate and fill the secret_key_base in your application credentials
+
+Generate the `secret_key_base` with `bin/rake secret`.
+Add it in your credentials using `EDITOR='nano' rails credentials:edit`:
 
 ```
-echo RAILS_ENV=production >> .env
-echo SECRET_KEY_BASE=$(bundle exec rake secret) >> .env
+secret_key_base: [Fill it with the secret key base you have generated]
 ```
 
-Create an environment configuration file for production mode: `nano config/secrets.yml`
+# Get a copy of the .env example file and fill it with the adequate information
 
-Paste into this file:
+Go in the root path of the `pia-back` project then copy the `.env-example` file in your own `.env` file, using this command line: `cp .env-example .env`
 
-```
-production:
-  secret_key_base: <%= ENV["SECRET_KEY_BASE"] %>
-```
+Generate the `DEVISE_SECRET_KEY` with `bin/rake secret` and paste the secret key in the file.
+
+Generate the `DEVISE_PEPPER` with `bin/rake secret` and paste the secret key in the file.
 
 # Run the migrations to create the tables of the database
 
