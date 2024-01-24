@@ -1,25 +1,4 @@
-# [FRANÇAIS] Installation du Front Office et du Back Office de PIA avec Ubuntu serveur 20.04
-
-* [Installer toutes les dépendances](https://github.com/LINCnil/pia-back/wiki/Installer-toutes-les-d%C3%A9pendances)
-* Installer un serveur web (choisir entre Apache2 et Nginx)
-  * [Apache2](https://github.com/LINCnil/pia-back/wiki/Installer-un-serveur-web-(Apache2))
-  * [Nginx](https://github.com/LINCnil/pia-back/wiki/Installer-un-serveur-web-(Nginx))
-* Installer les applications (PIA et/ou PIA-BACK)
-  * Installer le Front Office (PIA)
-    * [Installer NVM et YARN](https://github.com/LINCnil/pia-back/wiki/Installation-de-NVM-et-de-YARN)
-    * [Installer l'application PIA](https://github.com/LINCnil/pia-back/wiki/Installer-l'application-PIA)
-      * [Configurer Apache2](https://github.com/LINCnil/pia-back/wiki/Configurer-Apache2-pour-PIA)
-      * [Configurer Nginx](https://github.com/LINCnil/pia-back/wiki/Configurer-Nginx-pour-PIA)
-  * Installer le Back Office (PIA-BACK)
-    * [Installer Ruby](https://github.com/LINCnil/pia-back/wiki/Installer-Ruby)
-    * [Installer PostgreSQL](https://github.com/LINCnil/pia-back/wiki/Installer-PostgreSQL)
-    * [Installer PhusionPassenger](https://github.com/LINCnil/pia-back/wiki/Installer-PhusionPassenger)
-    * [Installer l'application PIA-BACK](https://github.com/LINCnil/pia-back/wiki/Installer-l'application-PIA-BACK)
-      * [Configurer Apache2](https://github.com/LINCnil/pia-back/wiki/Configurer-Apache2-pour-PIA-BACK)
-      * [Configurer Nginx](https://github.com/LINCnil/pia-back/wiki/Configurer-Nginx-pour-PIA-BACK)
-* [Activer SSL pour HTTPS](https://github.com/LINCnil/pia-back/wiki/Activer-SSL-pour-HTTPS)
-
-# [ENGLISH] Installing PIA's Frontend and Backend on an Ubuntu 20.04 server
+# Installing `pia` (Frontend) and `pia-back` (Backend) on an Ubuntu 20.04 server
 
 * [Install all dependencies](https://github.com/LINCnil/pia-back/wiki/Install-all-dependencies)
 * Install a web server (Choose between Apache2 or Nginx)
