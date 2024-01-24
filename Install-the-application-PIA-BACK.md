@@ -1,6 +1,6 @@
 # Summary
 
-* [Clone the `pia-back` repository](https://github.com/LINCnil/pia-back/wiki/Install-the-application-PIA-BACK#clone-the-pia-back-repository)
+* [Clone the `pia-back` repository and go in it](https://github.com/LINCnil/pia-back/wiki/Install-the-application-PIA-BACK#clone-the-pia-back-repository-and-go-in-it)
 * [Create and fill the database.yml file](https://github.com/LINCnil/pia-back/wiki/Install-the-application-PIA-BACK#create-and-fill-the-databaseyml-file)
 * [Install all dependencies](https://github.com/LINCnil/pia-back/wiki/Install-the-application-PIA-BACK#install-all-dependencies)
 * [Generate and fill the secret_key_base in your application credentials](https://github.com/LINCnil/pia-back/wiki/Install-the-application-PIA-BACK#generate-and-fill-the-secret_key_base-in-your-application-credentials)
