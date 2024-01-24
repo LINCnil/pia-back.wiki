@@ -1,4 +1,11 @@
+### Summary
+
 * [Clone the `pia-back` repository](https://github.com/LINCnil/pia-back/wiki/Install-the-application-PIA-BACK#clone-the-pia-back-repository)
+* [Create and fill the database.yml file](https://github.com/LINCnil/pia-back/wiki/Install-the-application-PIA-BACK#create-and-fill-the-databaseyml-file)
+* [Install all dependencies](https://github.com/LINCnil/pia-back/wiki/Install-the-application-PIA-BACK#install-all-dependencies)
+* [Configure SECRET_KEY_BASE and RAILS_ENV production](https://github.com/LINCnil/pia-back/wiki/Install-the-application-PIA-BACK#configure-secret_key_base-and-rails_env-production)
+* [Run the migrations to create the tables of the database](https://github.com/LINCnil/pia-back/wiki/Install-the-application-PIA-BACK#run-the-migrations-to-create-the-tables-of-the-database)
+* [Configure the application and generate your CLIENT ID and CLIENT SECRET](https://github.com/LINCnil/pia-back/wiki/Install-the-application-PIA-BACK#configure-the-application-and-generate-your-client-id-and-client-secret)
 
 ### Clone the `pia-back` repository
 
@@ -23,7 +30,7 @@ If needed you can overwrite the ruby version with: `rbenv local x.y.z`
 
 Launch bundler to install all dependencies: `bundle install`
 
-### Configure SECRET_KEY_BASE and RAILS_ENV production:
+### Configure SECRET_KEY_BASE and RAILS_ENV production
 
 ```
 echo RAILS_ENV=production >> .env
