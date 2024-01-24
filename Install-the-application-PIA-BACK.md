@@ -1,4 +1,4 @@
-### Summary
+# Summary
 
 * [Clone the `pia-back` repository](https://github.com/LINCnil/pia-back/wiki/Install-the-application-PIA-BACK#clone-the-pia-back-repository)
 * [Create and fill the database.yml file](https://github.com/LINCnil/pia-back/wiki/Install-the-application-PIA-BACK#create-and-fill-the-databaseyml-file)
@@ -7,7 +7,7 @@
 * [Run the migrations to create the tables of the database](https://github.com/LINCnil/pia-back/wiki/Install-the-application-PIA-BACK#run-the-migrations-to-create-the-tables-of-the-database)
 * [Configure the application and generate your CLIENT ID and CLIENT SECRET](https://github.com/LINCnil/pia-back/wiki/Install-the-application-PIA-BACK#configure-the-application-and-generate-your-client-id-and-client-secret)
 
-### Clone the `pia-back` repository
+# Clone the `pia-back` repository
 
 Clone the repository and `cd` into its folder:
 
@@ -15,7 +15,7 @@ Clone the repository and `cd` into its folder:
 cd ~/ && git clone https://github.com/LINCnil/pia-back.git && sudo mv ~/pia-back /var/www && cd /var/www/pia-back
 ```
 
-### Create and fill the database.yml file
+# Create and fill the database.yml file
 
 Make a copy of the example database config yaml file:
 ```
@@ -24,13 +24,13 @@ cp config/database.example.yml config/database.yml
 
 Open the file (ex: `nano config/database.yml`) and fill the fields `username` and `password` for each environment with the PostgreSQL username and password created in the step [Install PostgreSQL](https://github.com/LINCnil/pia-back/wiki/Install-PostgreSQL).
 
-### Install all dependencies
+# Install all dependencies
 
 If needed you can overwrite the ruby version with: `rbenv local x.y.z`
 
 Launch bundler to install all dependencies: `bundle install`
 
-### Configure SECRET_KEY_BASE and RAILS_ENV production
+# Configure SECRET_KEY_BASE and RAILS_ENV production
 
 ```
 echo RAILS_ENV=production >> .env
@@ -46,14 +46,14 @@ production:
   secret_key_base: <%= ENV["SECRET_KEY_BASE"] %>
 ```
 
-### Run the migrations to create the tables of the database
+# Run the migrations to create the tables of the database
 
 ```
 RAILS_ENV=production bin/rails db:create
 RAILS_ENV=production bin/rails db:migrate
 ```
 
-### Configure the application and generate your CLIENT ID and CLIENT SECRET
+# Configure the application and generate your CLIENT ID and CLIENT SECRET
 
 Set `ENABLE_AUTHENTICATION=true` inside your `.env` file
 
