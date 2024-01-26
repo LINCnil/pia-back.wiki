@@ -25,6 +25,11 @@ Enable this new site:
 
 ```
 sudo ln -s /etc/nginx/sites-available/pia-back /etc/nginx/sites-enabled/pia-back
+```
+
+Reload Nginx:
+
+```
 sudo systemctl reload nginx
 ```
 
