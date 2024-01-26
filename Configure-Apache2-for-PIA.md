@@ -9,11 +9,11 @@ And paste:
         ServerName _YOUR_DOMAIN_NAME_
 
         ServerAdmin _YOUR_EMAIL_SUPPORT_
-        DocumentRoot /var/www/pia/dist/pia
+        DocumentRoot /var/www/pia/dist/pia-angular
         ErrorLog ${APACHE_LOG_DIR}/error_pia.log
         CustomLog ${APACHE_LOG_DIR}/access_pia.log combined
 
-        <Directory /var/www/pia/dist/pia>
+        <Directory /var/www/pia/dist/pia-angular>
                 Allow from all
                 Options -MultiViews
         </Directory>
