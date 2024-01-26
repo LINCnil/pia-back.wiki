@@ -7,6 +7,8 @@ Create a config file:
 sudo nano /etc/nginx/sites-available/pia-back
 ```
 
+Beware with the port here, `<VirtualHost *:80>` it might be a different port for you, if for example your Front already uses this one.
+
 ```
 server {
     listen 80;
