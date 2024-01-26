@@ -33,6 +33,8 @@ Beware with the port here, `<VirtualHost *:80>` it might be a different port for
 
 Enable this new site and reload Apache2:
 
-`sudo a2ensite pia-back && sudo systemctl reload apache2`
+- `sudo a2ensite pia-back`
+
+- `sudo systemctl reload apache2`
 
 If you have made some update on pia-back, please restart the application following the Passenger documentation https://www.phusionpassenger.com/library/admin/apache/restart_app.html
