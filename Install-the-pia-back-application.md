@@ -45,7 +45,7 @@ Launch bundler to install all dependencies: `bundle install`
 
 - Generate the `secret_key_base` with `bin/rake secret`.
 
-- Add it in your credentials using `EDITOR='nano' rails credentials:edit`:
+- Add it in your credentials using `EDITOR='nano' bin/rails credentials:edit`:
 
 ```
 secret_key_base: [Fill it with the secret key base you have generated]
@@ -80,7 +80,7 @@ See:
 You will need the CLIENT ID and the CLIENT SECRET data to enable the authentication mode in your PIA Frontend application, in the "Settings" page.
 
 # SMTP configuration
-Set up the SMTP credentials using `EDITOR='nano' rails credentials:edit`:
+Set up the SMTP credentials using `EDITOR='nano' bin/rails credentials:edit`:
 
 ```
 email_from: pia@xxxx.com
