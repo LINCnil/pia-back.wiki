@@ -8,9 +8,9 @@ Use the sh script for easy install:
 curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.3/install.sh | bash
 `
 
-Install node version 14 using NVM manager
+Install node version 20 using NVM manager
 `
-source ~/.bashrc && nvm install 14
+source ~/.bashrc && nvm install 20
 `
 
 Install Yarn:
