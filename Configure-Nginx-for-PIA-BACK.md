@@ -23,14 +23,10 @@ server {
 
 Enable this new site:
 
-```
-sudo ln -s /etc/nginx/sites-available/pia-back /etc/nginx/sites-enabled/pia-back
-```
+- `sudo ln -s /etc/nginx/sites-available/pia-back /etc/nginx/sites-enabled/pia-back`
 
 Reload Nginx:
 
-```
-sudo systemctl reload nginx
-```
+- `sudo systemctl reload nginx`
 
 If you have made some update on pia-back, please restart the application following the Passenger documentation https://www.phusionpassenger.com/library/admin/apache/restart_app.html
