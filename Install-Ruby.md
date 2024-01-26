@@ -45,12 +45,12 @@ Which gives a list of versions to choose from.
 
 We recommend installing 3.1.3 or higher with the command:
 ```
-rbenv install 3.1.3
+rbenv install 3.1.4
 ```
 
 After the compilation, you must set the ruby version as global:
 ```
-rbenv global 3.1.3
+rbenv global 3.1.4
 ```
 
 ## Checking your Ruby version
