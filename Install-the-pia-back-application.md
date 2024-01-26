@@ -43,8 +43,9 @@ Launch bundler to install all dependencies: `bundle install`
 
 # Generate and fill the secret_key_base in your application credentials
 
-Generate the `secret_key_base` with `bin/rake secret`.
-Add it in your credentials using `EDITOR='nano' rails credentials:edit`:
+- Generate the `secret_key_base` with `bin/rake secret`.
+
+- Add it in your credentials using `EDITOR='nano' rails credentials:edit`:
 
 ```
 secret_key_base: [Fill it with the secret key base you have generated]
