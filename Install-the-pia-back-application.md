@@ -117,7 +117,7 @@ This will enable the authentication block on the `pia` Frontend homepage:
  
 ## Create the first admin account
 
-Enter the rails console with `bin/rails c`
+Enter the rails console with `bin/rails c -e=production`
 
 Launch the command `User.create(email: 'YOUR_EMAIL', password: 'Azeazeaze123-', password_confirmation: 'Azeazeaze123-')` (your password should be at least 12 characters long, with numbers and special characters).
 
