@@ -63,9 +63,11 @@ Go in the root path of the `pia-back` project then copy the `.env-example` file 
 
 # Create the database then the tables by running the migrations
 
-`RAILS_ENV=production bin/rails db:create`
+- `bin/rails db:create` (for test and development databases)
 
-`RAILS_ENV=production bin/rails db:migrate`
+- `RAILS_ENV=production bin/rails db:create`
+
+- `RAILS_ENV=production bin/rails db:migrate`
 
 # Configure the application and generate your CLIENT ID and CLIENT SECRET
 
