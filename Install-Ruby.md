@@ -43,7 +43,7 @@ rbenv install -l
 ```
 Which gives a list of versions to choose from.
 
-We recommend installing 3.1.3 or higher with the command:
+We recommend installing 3.1.4 or higher with the command:
 ```
 rbenv install 3.1.4
 ```
