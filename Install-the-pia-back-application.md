@@ -29,9 +29,9 @@ Make a copy of the example database config yaml file:
 cp config/database.example.yml config/database.yml
 ```
 
-Open the file, ex:
+Edit the file:
 
-`nano config/database.yml`)
+`nano config/database.yml`
 
 There, fill the fields `username` and `password` for each environment with the PostgreSQL username and password created in the step [Install PostgreSQL](https://github.com/LINCnil/pia-back/wiki/Install-PostgreSQL).
 
