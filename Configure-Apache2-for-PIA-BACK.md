@@ -6,6 +6,8 @@ Create a new VirtualHost:
 
 Change _YOUR_DOMAIN_NAME_, _YOUR_EMAIL_SUPPORT_ and _PATH_TO_RUBY_
 
+Beware with the port here, `<VirtualHost *:80>` it might be a different port for you, if for example your Front already uses this one.
+
 ```
 <VirtualHost *:80>
         ServerName _YOUR_DOMAIN_NAME_
