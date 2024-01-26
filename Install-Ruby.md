@@ -1,15 +1,5 @@
-## System install
-The quick way is to make a system install without version management.
+Install rbenv (see: https://github.com/rbenv/rbenv). 
 
-This can be achieved simply with the following command:
-```
-sudo apt-get install ruby ruby-dev
-```
-
-Then skip to the part "Checking your Ruby version" of this chapter.
-
-## Or with a version manager
-If your needs include version management, here is a short guide to install rbenv (see: https://github.com/rbenv/rbenv). 
 Start by cloning the following repository:
 
 ```
