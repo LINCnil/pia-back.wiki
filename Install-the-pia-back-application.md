@@ -71,7 +71,7 @@ Go in the root path of the `pia-back` project then copy the `.env-example` file 
 
 # Configure the application and generate your CLIENT ID and CLIENT SECRET
 
-Enter the rails console with `bin/rails c`
+Enter the rails console with `bin/rails c -e=production`
 
 Launch the command `Doorkeeper::Application.create(name: "PIA", redirect_uri: "urn:ietf:wg:oauth:2.0:oob", scopes: ["read", "write"])`
 
