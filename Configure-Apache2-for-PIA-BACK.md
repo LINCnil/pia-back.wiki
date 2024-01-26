@@ -31,9 +31,11 @@ Beware with the port here, `<VirtualHost *:80>` it might be a different port for
 </VirtualHost>
 ```
 
-Enable this new site and reload Apache2:
+Enable this new site:
 
 - `sudo a2ensite pia-back`
+
+Reload Apache2:
 
 - `sudo systemctl reload apache2`
 
