@@ -55,9 +55,11 @@ secret_key_base: [Fill it with the secret key base you have generated]
 
 Go in the root path of the `pia-back` project then copy the `.env-example` file in your own `.env` file, using this command line: `cp .env-example .env`
 
-Generate the `DEVISE_SECRET_KEY` with `bin/rake secret` and paste the secret key in the file.
+- Generate the `DEVISE_SECRET_KEY` with `bin/rake secret` and paste the secret key in the .env file.
 
-Generate the `DEVISE_PEPPER` with `bin/rake secret` and paste the secret key in the file.
+- Generate the `DEVISE_PEPPER` with `bin/rake secret` and paste the secret key in the .env file.
+
+- Also add in the .env file this key: `RAILS_ENV=production`
 
 # Create the database then the tables by running the migrations
 
