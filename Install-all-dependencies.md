@@ -9,9 +9,9 @@ We'll need this later to clone the PIA repository and other necessary elements.
 
 # Languages and others
 
-We use [asdf](https://asdf-vm.com/) to install ruby, nodejs and yarn on our server. Globally, Asdf is a tool allow us to install different versions of differents languages. 
+We use [asdf](https://asdf-vm.com/) to install Ruby, Node.js, and Yarn on our server. Globally, Asdf is a tool that allows us to install different versions of various languages.
 
-This is how to install it on debian/ubuntu based server with bash as main terminal.
+Here is how to install it on a Debian/Ubuntu-based server with Bash as the main terminal:
 
 `git clone https://github.com/asdf-vm/asdf.git ~/.asdf --branch v0.14.0`
 
@@ -20,6 +20,7 @@ Add the following to ~/.bashrc:
 `. "$HOME/.asdf/asdf.sh"`
 
 Completions must be configured by adding the following to your .bashrc:
-. "$HOME/.asdf/completions/asdf.bash"
 
-But if your environment is different, go to [asdf install guide](https://asdf-vm.com/guide/getting-started.html#_3-install-asdf). To manage ruby and nodejs you can also use another solution like rbenv and nvm.
+`. "$HOME/.asdf/completions/asdf.bash"`
+
+If your environment is different, refer to the [asdf install guide](https://asdf-vm.com/guide/getting-started.html#_3-install-asdf). To manage Ruby and Node.js, you can also use another solution like rbenv and nvm.
