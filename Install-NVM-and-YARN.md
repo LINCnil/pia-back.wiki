@@ -1,18 +1,34 @@
-# Install node with nvm manager
+# Install Node with NVM Manager
 
-This part is based on the [Nvm documentation](https://github.com/nvm-sh/nvm)
+We are going to use asdf for this part. Install Node.js and NVM with this command:
 
-Use the sh script for easy install:
+```bash
+asdf plugin add nodejs
+```
 
-`
-curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.3/install.sh | bash
-`
+Install Node.js version 20.10.0. This instruction will install the adapted version of NVM too: 
 
-Install node version 20 using NVM manager
-`
-source ~/.bashrc && nvm install 20
-`
+```bash
+asdf install nodejs 20.10.0
+```
+Now, we have to use it as our main nodejs version
 
-Install Yarn:
+```
+asdf global nodejs 20.10.0
+```
 
-`npm install -g yarn`
+# Next, install the Yarn plugin:
+
+```bash
+asdf plugin add yarn
+```
+
+We are using the yarn 1.22.19 and use it as our global yarn version.
+
+```
+asdf install yarn 1.22.19
+```
+
+```
+asdf global yarn 1.22.19
+```
