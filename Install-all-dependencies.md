@@ -11,7 +11,7 @@ We'll need this later to clone the PIA repository and other necessary elements.
 
 We use [asdf](https://asdf-vm.com/) to install Ruby, Node.js, and Yarn on our server. Globally, Asdf is a tool that allows us to install different versions of various languages.
 
-Here is how to install it on a Debian/Ubuntu-based server with Bash as the main terminal:
+Here is how to install it with Bash as the main terminal:
 
 `git clone https://github.com/asdf-vm/asdf.git ~/.asdf --branch v0.14.0`
 
