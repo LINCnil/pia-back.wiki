@@ -33,3 +33,10 @@ asdf install yarn 1.22.19
 ```
 asdf global yarn 1.22.19
 ```
+
+## Checking your Node version
+
+To show the current version, type:
+```
+node --version
+```
