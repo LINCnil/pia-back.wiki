@@ -1,17 +1,18 @@
-# Install Node.js with NPM
+# Install Node.js
 
-We are going to use asdf for this part. Install Node.js and NPM with this command:
+We are going to use asdf for this part.
+Install Node.js with this command:
 
 ```bash
 asdf plugin add nodejs
 ```
 
-Install Node.js version 20.10.0. This instruction will install the adapted version of NPM too: 
+Then install the adequate Node.js version 20.10.0: 
 
 ```bash
 asdf install nodejs 20.10.0
 ```
-Now, we have to use it as our main Node.js version
+Now, we have to use it as our main Node.js version:
 
 ```
 asdf global nodejs 20.10.0
