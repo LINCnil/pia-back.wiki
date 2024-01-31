@@ -5,7 +5,7 @@
   * [Apache2](https://github.com/LINCnil/pia-back/wiki/Install-a-web-server-(Apache2))
   * [Nginx](https://github.com/LINCnil/pia-back/wiki/Install-a-web-server-(Nginx))
 * Install the Frontend application (`pia`)
-  * [Install NVM and YARN](https://github.com/LINCnil/pia-back/wiki/Install-NVM-and-YARN)
+  * [Install Node.js and Yarn with asdf](https://github.com/LINCnil/pia-back/wiki/Install-Node.js-and-Yarn-with-asdf)
   * [Install the `pia` application](https://github.com/LINCnil/pia-back/wiki/Install-the-application-PIA)
     * [Configure Apache2](https://github.com/LINCnil/pia-back/wiki/Configure-Apache2-for-PIA)
     * [Configure Nginx](https://github.com/LINCnil/pia-back/wiki/Configure-Nginx-for-PIA)
