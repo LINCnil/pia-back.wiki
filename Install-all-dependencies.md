@@ -7,7 +7,7 @@ We'll need this later to clone the PIA repository and other necessary elements.
 
 * run `sudo apt-get -y install autoconf bison build-essential libssl-dev libyaml-dev libreadline6-dev zlib1g-dev libncurses5-dev libffi-dev libpq-dev`. These libraries are needed to install Ruby and all necessary gems to run PIA.
 
-# Languages and others
+# Install asdf
 
 We use [asdf](https://asdf-vm.com/) to install Ruby, Node.js, and Yarn on our server. Globally, Asdf is a tool that allows us to install different versions of various languages.
 
