@@ -18,7 +18,7 @@ Now, we have to use it as our main Node.js version:
 asdf global nodejs 20.10.0
 ```
 
-# Next, install the Yarn:
+# Next, install Yarn:
 
 ```bash
 asdf plugin add yarn
