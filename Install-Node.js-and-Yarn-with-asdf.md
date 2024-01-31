@@ -1,4 +1,4 @@
-# Install Node.js
+# Install Node.js:
 
 We are going to use asdf for this part.
 Install Node.js with this command:
@@ -18,7 +18,7 @@ Now, we have to use it as our main Node.js version:
 asdf global nodejs 20.10.0
 ```
 
-# Next, install the Yarn plugin:
+# Next, install the Yarn:
 
 ```bash
 asdf plugin add yarn
