@@ -10,7 +10,7 @@
     * [Configure Apache2](https://github.com/LINCnil/pia-back/wiki/Configure-Apache2-for-PIA)
     * [Configure Nginx](https://github.com/LINCnil/pia-back/wiki/Configure-Nginx-for-PIA)
 * Install the Backend application (`pia-back`)
-  * [Install Ruby](https://github.com/LINCnil/pia-back/wiki/Install-ruby)
+  * [Install Ruby with asdf](https://github.com/LINCnil/pia-back/wiki/Install-Ruby-with-asdf)
   * [Install PostgreSQL](https://github.com/LINCnil/pia-back/wiki/Install-PostgreSQL)
   * [Install PhusionPassenger](https://github.com/LINCnil/pia-back/wiki/Install-PhusionPassenger)
   * [Install the `pia-back` application](https://github.com/LINCnil/pia-back/wiki/Install-the-pia-back-application)
