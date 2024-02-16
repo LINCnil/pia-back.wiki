@@ -6,6 +6,6 @@
 
 - Go inside the folder: `cd /var/www/pia`
 
-- Type `yarn install` to download dependencies.
+- Download dependencies: `yarn install`
 
 - Then, build a production version with: `yarn prod` (this will create a **dist/pia-angular** directory). 
