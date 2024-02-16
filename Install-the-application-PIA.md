@@ -8,6 +8,4 @@
 
 - Type `yarn install` to download dependencies.
 
-- Then, build a production version with: `yarn prod`.
-
-This command will create a **dist/pia-angular** directory. 
+- Then, build a production version with: `yarn prod` (this will create a **dist/pia-angular** directory). 
