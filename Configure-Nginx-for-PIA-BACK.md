@@ -3,6 +3,7 @@
 Find the path to ruby with `which ruby`
 
 Create a config file:
+
 ```
 sudo nano /etc/nginx/sites-available/pia-back
 ```
@@ -25,11 +26,15 @@ server {
 
 Enable this new site:
 
-- `sudo ln -s /etc/nginx/sites-available/pia-back /etc/nginx/sites-enabled/pia-back`
+```
+sudo ln -s /etc/nginx/sites-available/pia-back /etc/nginx/sites-enabled/pia-back
+```
 
 Reload Nginx:
 
-- `sudo systemctl reload nginx`
+```
+sudo systemctl reload nginx
+```
 
 If you have made some update on pia-back, please restart the application following the Passenger documentation https://www.phusionpassenger.com/library/admin/apache/restart_app.html
 
@@ -40,9 +45,9 @@ If you have this error with libcrypo.so.1.1:
 PassengerAgent: /lib/x86_64-linux-gnu/libcrypto.so.1.1: version `OPENSSL_1_1_1' not found (required by PassengerAgent)
 ```
 
-Install libcrypto 1.1 manually:
+Install libssl 1.1 manually:
 
 ```
 wget https://debian.mirror.ac.za/debian/pool/main/o/openssl/libssl1.1_1.1.1w-0%2Bdeb11u1_amd64.deb
-sudo dpkg -i libssl1.1_1.1.1w-0%2Bdeb11u1_amd64.deb
+sudo dpkg -i libssl1.1_1.1.1w-0+deb11u1_amd64.deb
 ```
