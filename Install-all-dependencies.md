@@ -17,10 +17,13 @@ Here is how to install it with Bash as the main terminal:
 
 Add the following to ~/.bashrc:
 
-`. "$HOME/.asdf/asdf.sh"`
+`nano ~/.bashrc`
 
-Completions must be configured by adding the following to your .bashrc:
+then add these lines:
 
-`. "$HOME/.asdf/completions/asdf.bash"`
+```
+. "$HOME/.asdf/asdf.sh"
+. "$HOME/.asdf/completions/asdf.bash"
+```
 
 If your environment is different, refer to the [asdf install guide](https://asdf-vm.com/guide/getting-started.html#_3-install-asdf). To manage Ruby and Node.js, you can also use another solution like rbenv and nvm.
