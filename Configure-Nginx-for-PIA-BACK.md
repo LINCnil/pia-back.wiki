@@ -15,7 +15,7 @@ server {
     server_name _YOUR_DOMAIN_NAME_;
 
     # Tell Nginx and Passenger where your app's 'public' directory is
-    root /var/www/pia-back;
+    root /var/www/pia-back/public;
 
     # Turn on Passenger
     passenger_enabled on;
