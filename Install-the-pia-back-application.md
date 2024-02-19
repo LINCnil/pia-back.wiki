@@ -63,15 +63,13 @@ Go in the root path of the `pia-back` project then copy the `.env-example` file 
 
 # Create the database then the tables by running the migrations
 
-- `bin/rails db:create` (for test and development databases)
-
 - `RAILS_ENV=production bin/rails db:create`
 
 - `RAILS_ENV=production bin/rails db:migrate`
 
 # Configure the application and generate your CLIENT ID and CLIENT SECRET
 
-Enter the rails console with `bin/rails c -e=production`
+Enter the rails console with `RAILS_ENV=production bin/rails c`
 
 Launch the command `Doorkeeper::Application.create(name: "PIA", redirect_uri: "urn:ietf:wg:oauth:2.0:oob", scopes: ["read", "write"])`
 
@@ -105,7 +103,7 @@ The default locale for the content of the authentication emails is English (en).
 
 Define `DEFAULT_LOCALE="[locale key]"` inside your `.env` file to change the locale.
 
-For example, if you want to have French translations for the authenication emails, configure `DEFAULT_LOCALE="fr"` in your `.env` file.
+For example, if you want to have French translations for the authentication emails, configure `DEFAULT_LOCALE="fr"` in your `.env` file.
 
 Supported locales: bg, cs, da, de, el, en, es, et, fi, fr, hr, hu, it, lt, lv, nl, no, pl, pt, ro, sl, sv.
 
@@ -117,7 +115,7 @@ This will enable the authentication block on the `pia` Frontend homepage:
  
 ## Create the first admin account
 
-Enter the rails console with `bin/rails c -e=production`
+Enter the rails console with `RAILS_ENV=production bin/rails c`
 
 Launch the command `User.create(email: 'YOUR_EMAIL', password: 'Azeazeaze123-', password_confirmation: 'Azeazeaze123-')` (your password should be at least 12 characters long, with numbers and special characters).
 
