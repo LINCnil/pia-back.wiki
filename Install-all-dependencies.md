@@ -15,15 +15,24 @@ Here is how to install it with Bash as the main terminal:
 
 `git clone https://github.com/asdf-vm/asdf.git ~/.asdf --branch v0.14.0`
 
-Add the following to ~/.bashrc:
+Open the `.bashrc` file:
 
-`nano ~/.bashrc`
+```
+nano ~/.bashrc
+```
 
-then add these lines:
+And add the following lines at the end:
+
 
 ```
 . "$HOME/.asdf/asdf.sh"
 . "$HOME/.asdf/completions/asdf.bash"
 ```
 
-If your environment is different, refer to the [asdf install guide](https://asdf-vm.com/guide/getting-started.html#_3-install-asdf). To manage Ruby and Node.js, you can also use another solution like rbenv and nvm.
+Save and exit the file and execute:
+
+```
+source ~/.bashrc
+```
+
+If your environment differs, refer to the [asdf install guide](https://asdf-vm.com/guide/getting-started.html#_3-install-asdf). To manage Ruby and Node.js, you can also use another solution like rbenv and nvm.
