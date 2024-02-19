@@ -36,7 +36,9 @@ If you have made some update on pia-back, please restart the application followi
 
 If you have this error with libcrypo.so.1.1:
 
-`PassengerAgent: /lib/x86_64-linux-gnu/libcrypto.so.1.1: version `OPENSSL_1_1_1' not found (required by PassengerAgent)`
+```
+PassengerAgent: /lib/x86_64-linux-gnu/libcrypto.so.1.1: version `OPENSSL_1_1_1' not found (required by PassengerAgent)
+```
 
 Install libcrypto 1.1 manually:
 
