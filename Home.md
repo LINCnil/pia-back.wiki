@@ -1,4 +1,4 @@
-# Installation of `pia` (Frontend) and `pia-back` (Backend) on an Ubuntu 20.04 server
+# Installation of `pia` (Frontend) and `pia-back` (Backend) on an Ubuntu 22.04 server
 
 * [Install all dependencies](https://github.com/LINCnil/pia-back/wiki/Install-all-dependencies)
 * Install a web server:
