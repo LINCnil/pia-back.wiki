@@ -7,3 +7,5 @@ https://www.phusionpassenger.com/docs/advanced_guides/install_and_upgrade/apache
 * For Nginx:
 
 https://www.phusionpassenger.com/docs/advanced_guides/install_and_upgrade/nginx/install/oss/focal.html
+
+See also: https://github.com/LINCnil/pia-back/wiki/Configure-Nginx-for-PIA-BACK#error-with-libcrypto-and-phusion-passenger
