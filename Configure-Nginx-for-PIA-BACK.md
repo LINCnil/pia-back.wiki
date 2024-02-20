@@ -39,7 +39,9 @@ sudo systemctl reload nginx
 If you have made some update on pia-back, please restart the application following the Passenger documentation https://www.phusionpassenger.com/library/admin/apache/restart_app.html
 
 
-#### If you have this error with libcrypo.so.1.1:
+#### Error with libcrypto and phusion passenger
+
+If you have this error with libcrypo.so.1.1:
 
 > PassengerAgent: /lib/x86_64-linux-gnu/libcrypto.so.1.1: version `OPENSSL_1_1_1' not found (required by PassengerAgent)
 
