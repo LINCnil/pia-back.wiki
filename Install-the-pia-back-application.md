@@ -154,7 +154,7 @@ ldap_admin_user_password: [Fill it with admin user password]
 
 ## [OPTIONAL] Single Sign-On (SSO)
 
-DISCLAIMER: SSO is not yet part of the `master` branch but it's available on the `sso` branch.
+*DISCLAIMER: SSO is not yet part of the `master` branch but it's available on the `sso` branch.*
 
 The following information are required to enable SSO mode, make sure you have them all:
 - "entity_id (issuer)"
@@ -165,11 +165,11 @@ Set this inside your `.env` file:
 
 ```
 ENABLE_SSO=true
-IDP_ENTITY_ID=[ENTITY_ID_VALUE]
-IDP_SSO_TARGET_URL=[SSO_TARGET_URL]
-IDP_SLO_TARGET_URL=[SSO_TARGET_URL]
-IDP_CERT=[SSO_CERTIFICATE_VALUE]
-SSO_FRONTEND_REDIRECTION=[FRONT_END_URL]
+IDP_ENTITY_ID=[ENTITY ID VALUE]
+IDP_SSO_TARGET_URL=[SSO TARGET URL]
+IDP_SLO_TARGET_URL=[SSO TARGET URL] (same URL than IDP_SSO_TARGET_URL)
+IDP_CERT=[SSO CERTIFICATE VALUE]
+SSO_FRONTEND_REDIRECTION=[FRONT END URL]
 ```
 
 Restart your `pia-back` rails app.
