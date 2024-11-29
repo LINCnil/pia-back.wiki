@@ -161,7 +161,7 @@ The following information are required to enable SSO mode, make sure you have th
 - "sso_service_url (idp_sso_target_url)"
 - "idp_cert (idp_cert_fingerprint)"
 
-set those informations inside your `.env` file.
+Set this inside your `.env` file:
 
 ```
 ENABLE_SSO=true
