@@ -7,16 +7,16 @@ Install Ruby with this command:
 asdf plugin add ruby
 ```
 
-Then install the adequate Ruby version 3.3.0:
+Then install the adequate Ruby version 3.3.x (See the corresponding version https://github.com/LINCnil/pia-back/blob/master/.ruby-version):
 
 ```
-asdf install ruby 3.3.0
+asdf install ruby 3.3.x
 ```
 
 Now, we have to use it as our main Ruby version:
 
 ```
-asdf global ruby 3.3.0
+asdf global ruby 3.3.x
 ```
 
 ## Checking your Ruby version
