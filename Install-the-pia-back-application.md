@@ -79,7 +79,7 @@ See:
 
 ![image](https://github.com/LINCnil/pia-back/assets/24872475/b82f817d-6faa-4e9a-b5bb-df056049abc5)
 
-You will need the CLIENT ID and the CLIENT SECRET data to enable the authentication mode in your PIA Frontend application, in the "Settings" page.
+You will need to fill the URL of your backend, the CLIENT ID and the CLIENT SECRET data to link your PIA Frontend application to your PIA Backend application. To do that, fill the information in the "Settings" page of your PIA Frontend application.
 
 # SMTP configuration
 Set up the SMTP credentials using `EDITOR='nano' bin/rails credentials:edit`:
@@ -107,7 +107,7 @@ For example, if you want to have French translations for the authentication emai
 
 Supported locales: bg, cs, da, de, el, en, es, et, fi, fr, hr, hu, it, lt, lv, nl, no, pl, pt, ro, sl, sv.
 
-# [OPTIONAL] Enable the authentication mode
+# Enable the authentication mode
 
 Set `ENABLE_AUTHENTICATION=true` inside your `.env` file.
 This will enable the authentication block on the `pia` Frontend homepage:
