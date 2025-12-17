@@ -122,12 +122,9 @@ Launch the command `User.create(email: 'YOUR_EMAIL', password: 'Azeazeaze123-', 
 Get your user, add him all roles and unlock him with the **unlock_access!** method:
 
 ```
-    a = User.last
-    a.is_technical_admin = true
-    a.is_functional_admin = true
-    a.is_user = true
-    a.unlock_access!
-    a.save
+    user = User.last
+    user.update(is_technical_admin: true, is_functional_admin: true, is_user: true)
+    user.unlock_access!
 ```
 
 ## [OPTIONAL] Enable LDAP mode
