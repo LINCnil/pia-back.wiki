@@ -53,7 +53,7 @@ secret_key_base: [Fill it with the secret key base you have generated]
 
 # Get a copy of the .env example file and fill it with the adequate information
 
-Go in the root path of the `pia-back` project then copy the `.env-example` file in your own `.env` file, using this command line: `cp .env-example .env`
+Go in the root path of the `pia-back` project then copy the `.env.example` file in your own `.env` file, using this command line: `cp .env.example .env`
 
 - Generate the `DEVISE_SECRET_KEY` with `bin/rake secret` and paste the secret key in the .env file.
 
