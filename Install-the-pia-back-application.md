@@ -82,7 +82,7 @@ See:
 You will need to fill the URL of your backend, the CLIENT ID and the CLIENT SECRET data to link your PIA Frontend application to your PIA Backend application. To do that, fill the information in the "Settings" page of your PIA Frontend application.
 
 # SMTP configuration
-Set up the SMTP credentials using `EDITOR='nano' bin/rails credentials:edit`:
+Set up the SMTP credentials using `EDITOR=nano RAILS_ENV=production bin/rails credentials:edit`:
 
 ```
 email_from: pia@xxxx.com
