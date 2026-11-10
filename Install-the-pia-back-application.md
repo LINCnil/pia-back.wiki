@@ -11,7 +11,7 @@
 * [Configure the default locale for the authentication emails](https://github.com/LINCnil/pia-back/wiki/Install-the-pia-back-application#configure-the-default-locale-for-the-authentication-emails)
 * [[OPTIONAL] Enable the authentication mode](https://github.com/LINCnil/pia-back/wiki/Install-the-pia-back-application#optional-enable-the-authentication-mode)
   * [Create the first admin account](https://github.com/LINCnil/pia-back/wiki/Install-the-pia-back-application#create-the-first-admin-account)
-  * [[DEPRECATED] Enable LDAP mode](https://github.com/LINCnil/pia-back/wiki/Install-the-pia-back-application#optional-enable-ldap-mode)
+  * [[DEPRECATED] Enable LDAP mode](https://github.com/LINCnil/pia-back/wiki/Install-the-pia-back-application#deprecated-enable-ldap-mode)
   * [[OPTIONAL] Single Sign-On (SSO)](https://github.com/LINCnil/pia-back/wiki/Install-the-pia-back-application#optional-single-sign-on-sso)
 
 # Clone the `pia-back` repository and go in it
