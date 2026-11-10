@@ -11,7 +11,7 @@
 * [Configure the default locale for the authentication emails](https://github.com/LINCnil/pia-back/wiki/Install-the-pia-back-application#configure-the-default-locale-for-the-authentication-emails)
 * [[OPTIONAL] Enable the authentication mode](https://github.com/LINCnil/pia-back/wiki/Install-the-pia-back-application#optional-enable-the-authentication-mode)
   * [Create the first admin account](https://github.com/LINCnil/pia-back/wiki/Install-the-pia-back-application#create-the-first-admin-account)
-  * [[OPTIONAL] Enable LDAP mode](https://github.com/LINCnil/pia-back/wiki/Install-the-pia-back-application#optional-enable-ldap-mode)
+  * [[DEPRECATED] Enable LDAP mode](https://github.com/LINCnil/pia-back/wiki/Install-the-pia-back-application#optional-enable-ldap-mode)
   * [[OPTIONAL] Single Sign-On (SSO)](https://github.com/LINCnil/pia-back/wiki/Install-the-pia-back-application#optional-single-sign-on-sso)
 
 # Clone the `pia-back` repository and go in it
@@ -127,7 +127,7 @@ Get your user, add him all roles and unlock him with the **unlock_access!** meth
     user.unlock_access!
 ```
 
-## [OPTIONAL] Enable LDAP mode
+## [DEPRECATED] Enable LDAP mode
 If you want to use the LDAP authentification mode, set `DEVISE_LDAP_LOGGER=true` inside your `.env` file.
 
 
