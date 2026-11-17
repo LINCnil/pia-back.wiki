@@ -9,7 +9,7 @@
 * [Configure the application and generate your CLIENT ID and CLIENT SECRET](https://github.com/LINCnil/pia-back/wiki/Install-the-pia-back-application#configure-the-application-and-generate-your-client-id-and-client-secret)
 * [SMTP configuration](https://github.com/LINCnil/pia-back/wiki/Install-the-pia-back-application#smtp-configuration)
 * [Configure the default locale for the authentication emails](https://github.com/LINCnil/pia-back/wiki/Install-the-pia-back-application#configure-the-default-locale-for-the-authentication-emails)
-* [[OPTIONAL] Enable the authentication mode](https://github.com/LINCnil/pia-back/wiki/Install-the-pia-back-application#optional-enable-the-authentication-mode)
+* Enable the authentication mode](https://github.com/LINCnil/pia-back/wiki/Install-the-pia-back-application#enable-the-authentication-mode)
   * [Create the first admin account](https://github.com/LINCnil/pia-back/wiki/Install-the-pia-back-application#create-the-first-admin-account)
   *   [\[OPTIONAL\] Enable LDAP mode](https://github.com/LINCnil/pia-back/wiki/Install-the-pia-back-application#optional-enable-ldap-mode)
   * [[OPTIONAL] Single Sign-On (SSO)](https://github.com/LINCnil/pia-back/wiki/Install-the-pia-back-application#optional-single-sign-on-sso)
