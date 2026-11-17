@@ -11,7 +11,7 @@
 * [Configure the default locale for the authentication emails](https://github.com/LINCnil/pia-back/wiki/Install-the-pia-back-application#configure-the-default-locale-for-the-authentication-emails)
 * [[OPTIONAL] Enable the authentication mode](https://github.com/LINCnil/pia-back/wiki/Install-the-pia-back-application#optional-enable-the-authentication-mode)
   * [Create the first admin account](https://github.com/LINCnil/pia-back/wiki/Install-the-pia-back-application#create-the-first-admin-account)
-  * [[DEPRECATED] Enable LDAP mode](https://github.com/LINCnil/pia-back/wiki/Install-the-pia-back-application#deprecated-enable-ldap-mode)
+  *   [\[OPTIONAL\] Enable LDAP mode](https://github.com/LINCnil/pia-back/wiki/Install-the-pia-back-application#optional-enable-ldap-mode)
   * [[OPTIONAL] Single Sign-On (SSO)](https://github.com/LINCnil/pia-back/wiki/Install-the-pia-back-application#optional-single-sign-on-sso)
 
 # Clone the `pia-back` repository and go in it
@@ -127,27 +127,95 @@ Get your user, add him all roles and unlock him with the **unlock_access!** meth
     user.unlock_access!
 ```
 
-## [DEPRECATED] Enable LDAP mode
-If you want to use the LDAP authentification mode, set `DEVISE_LDAP_LOGGER=true` inside your `.env` file.
 
+## [OPTIONAL] Enable LDAP mode
 
-Set up the environment credentials variables using `EDITOR='nano' rails credentials:edit`:
+The LDAP mode lets your users sign in with their directory (LDAP) credentials. It requires the authentication mode (`ENABLE_AUTHENTICATION=true`, see above).
 
-```
-ldap_host: [Fill it with the LDAP host]
-ldap_port: [Fill it with the LDAP port]
-ldap_attribute: [Fill it with the LDAP attribute]
-ldap_base: [Fill it with the LDAP base]
-ldap_ssl: [true or false]
-```
+Set `LDAP_ENABLED=true` inside your `.env` file (`true` or `false`; `1`/`0`, `yes`/`no` and `on`/`off` also work).
 
-If admin user binding is a necessity,
-set `DEVISE_LDAP_LOGGER_ADMIN_BIND=true` inside your `.env` file and set up LDAP admin user credentials:
+Replace the example values of the `production` section of `config/ldap.yml` with those of your directory:
 
 ```
-ldap_admin_user: [Fill it with the LDAP admin user]
-ldap_admin_user_password: [Fill it with admin user password]
+production:
+  host: [Fill it with the LDAP host]
+  port: [Fill it with the LDAP port, usually 636 for simple_tls and 389 for start_tls]
+  attribute: [Fill it with the LDAP attribute holding the login, for example uid or cn]
+  base: [Fill it with the LDAP base where the users are searched]
+  ssl: [simple_tls, start_tls or false]
 ```
+
+*   `simple_tls` (also `true`) encrypts the connection from the start (LDAPS). `start_tls` upgrades it with StartTLS. Always use one of them: with `false` or no value, the passwords are sent in clear text and a warning is logged.
+*   In `development`, the same section reads its values from the Rails credentials instead (`ldap_host`, `ldap_port`, `ldap_attribute`, `ldap_base`, `ldap_ssl`, `ldap_admin_user` and `ldap_admin_user_password`), set using `EDITOR='nano' rails credentials:edit`.
+
+If your directory does not allow anonymous searches, set `LDAP_ADMIN_BIND=true` inside your `.env` file and add the LDAP admin user credentials to the same section of `config/ldap.yml`:
+
+```
+  admin_user: [Fill it with the LDAP admin user]
+  admin_password: [Fill it with admin user password]
+```
+
+Without the admin binding, the users are searched anonymously. If the directory refuses it, the login falls back to the DN `attribute=login,base`, which only works for users located directly under the base.
+
+Restart your `pia-back` rails app.
+
+### TLS certificates
+
+The certificate and the host name of the LDAP server are verified using the system trust store. With a self-signed certificate or a private certificate authority (CA), the login fails with `LDAP TLS certificate verification failed` in the logs. Trust your CA with the `encryption` setting, which replaces `ssl`:
+
+```
+production:
+  ...
+  encryption:
+    method: start_tls
+    tls_options:
+      ca_file: /path/to/ldap-ca.pem
+```
+
+`method` is `simple_tls` or `start_tls`. As a last resort, you can disable the verification with `verify_certificates: false` inside `encryption`. Only do it on a network you fully trust: anyone able to intercept the connection could impersonate the directory and capture the passwords. A warning is logged on every connection.
+
+### How the login works
+
+*   The user is searched in the directory using `attribute` under `base`, then authenticated with their own password.
+*   The first time a user signs in with LDAP, a local user is created with the LDAP `mail` attribute as email (or the login when there is none). It has the user role only, no administrator role.
+*   If the LDAP server refuses the credentials, or if the check fails (connection or TLS error, invalid configuration...), the login falls back to the local email/password authentication, so the local administrator accounts keep working during an LDAP outage. The users created by LDAP only have a random local password: they cannot sign in until the directory is available again.
+*   An LDAP user is never linked to an existing local account by email. If the LDAP email already belongs to a local account with another login, the sign-in fails with HTTP 422. To let that user sign in with LDAP, set the login of the existing account to the LDAP login in the rails console:
+
+```
+User.find_by!(email: 'alice@example.test').update!(login: 'alice')
+```
+
+*   LDAP group checks and LDAP password changes are not supported.
+
+### Upgrading from the previous LDAP mode
+
+| Previous setting (deprecated) | New setting |
+| --- | --- |
+| `DEVISE_LDAP_LOGGER=true` | `LDAP_ENABLED=true` |
+| `DEVISE_LDAP_LOGGER_ADMIN_BIND=true` | `LDAP_ADMIN_BIND=true` |
+
+*   The old variables still work while the new ones are unset or empty, but a deprecation warning is logged at boot.
+*   Be careful when you rename them: with the old variables, any non-empty `DEVISE_LDAP_LOGGER` (even `false`) enabled LDAP and any defined `DEVISE_LDAP_LOGGER_ADMIN_BIND` (even empty or `false`) enabled the admin binding. The new variables are real booleans: remove the old lines and set the new ones explicitly.
+*   `DEVISE_LDAP_LOGGER` does not control the debug logs anymore.
+*   The server certificate is now verified. A self-signed or private-CA certificate that used to work must be trusted explicitly (see "TLS certificates").
+
+### Troubleshooting
+
+The LDAP messages are written in the application logs, which Passenger sends to the web server error log (`/var/log/apache2/error_pia_back.log` with the Apache2 virtual host of this wiki, `/var/log/nginx/error.log` with Nginx).
+
+| Message | Meaning |
+| --- | --- |
+| `LDAP authentication error, falling back to local authentication: ...` | The LDAP check failed, the reason follows. The local authentication is used instead. |
+| `... LDAP TLS certificate verification failed ...` | The server certificate is not trusted. See "TLS certificates". |
+| `... LDAP connection failed (...)` | The directory cannot be reached (connection refused, unknown host, timeout...). Check `host`, `port`, `ssl` and the firewall. A hanging directory delays each login by up to 10 seconds. |
+| `... LDAP search bind failed ...` | The bind used for the search (admin binding) is refused. Check `admin_user` and `admin_password`. |
+| `... LDAP search returned multiple matching users` | `attribute` is not unique under `base`. |
+| `LDAP user bind refused (result code ...)` | The directory refused the user (wrong password, locked or disabled account...). |
+| `LDAP search did not return the user; using the legacy DN format` | The search found nobody, or anonymous searches are refused. If the login then fails, check `base` and `attribute`, or enable the admin binding. |
+| HTTP 422 and `Validation failed: Email has already been taken` | The LDAP email already belongs to a local account. See "How the login works". |
+
+
+
 
 ## [OPTIONAL] Single Sign-On (SSO)
 
